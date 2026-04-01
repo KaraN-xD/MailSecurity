@@ -1,0 +1,17 @@
+From: attacker@fake.com
+To: victim@company.com
+Subject: Urgent Action Required
+
+Hello User,
+
+We have noticed unusual login activity on your account.
+Please click this link to verify your information:
+https://malicious-site.com/login
+
+Also, visit our official website for help:
+https://www.google.com
+
+Please download the attached file for more details.
+
+Thank you,
+Security Team
